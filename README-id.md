@@ -35,6 +35,7 @@ DbWox menyediakan antarmuka desktop yang nyaman digunakan dalam mode gelap maupu
 
 **Yang baru**
 
+- **Ikon setup Windows:** installer kini menampilkan ikon DBWox di Windows Explorer, menggantikan ikon aplikasi generik. Ukuran unduhan Windows: **122,6 MB (122.552.480 byte)**. Paket macOS dan Linux tidak berubah; manifest dan checksum SHA-256 telah diperbarui.
 - **Desain tabel:** New/Modify Table berbasis form dan SQL Preview untuk engine yang didukung, dengan batasan sesuai masing-masing engine.
 - **Database Explorer:** penyempurnaan mode verbose, pemuatan metadata, Browse Data, dan Describe.
 - **API Services:** perbaikan konfigurasi JWT, Scan & Detect, preview resource, dan filter relasi child.
@@ -47,7 +48,7 @@ DbWox menyediakan antarmuka desktop yang nyaman digunakan dalam mode gelap maupu
 
 | Platform | Paket | Ukuran unduhan |
 |---|---|---|
-| Windows x64 | [Installer](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) | 122,6 MB (122.594.464 byte) |
+| Windows x64 | [Installer](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) | 122,6 MB (122.552.480 byte) |
 | macOS Intel / Apple Silicon | [ZIP portabel](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) | 72,2 MB (72.204.112 byte) |
 | Linux x64 / ARM64 | [ZIP portabel](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip) | 72,2 MB (72.213.508 byte) |
 

@@ -35,6 +35,7 @@ DbWox provides a comfortable dark and light desktop interface for database work.
 
 **What's new**
 
+- **Windows setup icon:** the installer now displays the DBWox icon in Windows Explorer instead of the generic application icon. Windows download: **122.6 MB (122,552,480 bytes)**. The macOS and Linux packages are unchanged; the manifest and SHA-256 checksums have been refreshed.
 - **Table designer:** form-based New/Modify Table and SQL Preview across supported engines, with engine-specific limitations.
 - **Database Explorer:** improved verbose mode, metadata loading, Browse Data, and Describe.
 - **API Services:** improved JWT configuration, Scan & Detect, resource previews, and child relationship filtering.
@@ -47,7 +48,7 @@ DbWox provides a comfortable dark and light desktop interface for database work.
 
 | Platform | Package | Download size |
 |---|---|---|
-| Windows x64 | [Installer](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) | 122.6 MB (122,594,464 bytes) |
+| Windows x64 | [Installer](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) | 122.6 MB (122,552,480 bytes) |
 | macOS Intel / Apple Silicon | [Portable ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) | 72.2 MB (72,204,112 bytes) |
 | Linux x64 / ARM64 | [Portable ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip) | 72.2 MB (72,213,508 bytes) |
 

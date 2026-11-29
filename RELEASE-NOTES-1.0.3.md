@@ -3,6 +3,8 @@
 DBWox 1.0.3 menghadirkan peningkatan pengelolaan struktur tabel, API Services, integrasi Postman, dan pengalaman penggunaan.
 
 ### Paket diperbarui — 29 November 2026
+
+- **Ikon setup Windows:** installer kini menampilkan ikon DBWox di Windows Explorer, menggantikan ikon aplikasi generik. Ukuran unduhan Windows: **122,6 MB (122.552.480 byte)**. Paket macOS dan Linux tidak berubah; manifest dan checksum SHA-256 telah diperbarui.
 - Paket lebih kecil: Windows sekitar 122,6 MB; macOS/Linux sekitar 72,2 MB per paket. Duplikasi fat JAR dihapus; hanya 97 library inti ikut terpaket.
 - Driver JDBC diunduh sesuai database engine saat diperlukan. Library Docker, Access, DBF, dan JSqlParser juga diunduh saat fitur terkait digunakan, diverifikasi checksum, lalu disimpan dalam cache lokal.
 - Pengecekan update otomatis berjalan di background dan menampilkan notifikasi kanan bawah yang membuka dialog update saat diklik.
@@ -61,6 +63,8 @@ Build dan pemeriksaan checksum/dependencies berhasil. Paket macOS/Linux belum di
 DBWox 1.0.3 improves table structure management, API Services, Postman integration, and usability.
 
 ### Refreshed packages — November 29, 2026
+
+- **Windows setup icon:** the installer now displays the DBWox icon in Windows Explorer instead of the generic application icon. Windows download: **122.6 MB (122,552,480 bytes)**. The macOS and Linux packages are unchanged; the manifest and SHA-256 checksums have been refreshed.
 - Smaller packages: approximately 122.6 MB for Windows and 72.2 MB each for macOS/Linux. Fat-JAR duplication removed; only 97 core libraries are bundled.
 - JDBC drivers download when needed for the selected database engine. Docker, Access, DBF and JSqlParser libraries also download on first feature use, with checksum verification and local caching.
 - Background update checks show a bottom-right notification; clicking it opens the update dialog.
