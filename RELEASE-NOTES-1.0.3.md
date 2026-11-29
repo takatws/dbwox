@@ -28,6 +28,21 @@ DBWox 1.0.3 menghadirkan peningkatan pengelolaan struktur tabel, API Services, i
 - Simpan pekerjaan dan tutup DBWox sebelum upgrade. Ekstrak ZIP ke folder baru agar tidak mencampur library versi lama.
 - Verifikasi file dengan `SHA256SUMS.txt`. `update-manifest.json` memuat versi aplikasi, dependencies, platform, ukuran, dan SHA-256 paket.
 
+### Microsoft Edge: “isn't commonly downloaded”
+
+Pesan SmartScreen ini berarti file belum memiliki reputasi unduhan yang cukup; pesan tersebut sendiri bukan berarti malware telah terdeteksi. Installer yang baru dibangun ulang dapat memunculkannya, dan DBWox saat ini memakai sertifikat self-signed. [Penjelasan Microsoft](https://support.microsoft.com/en-us/edge/how-can-smartscreen-help-protect-me-in-microsoft-edge).
+
+Untuk file yang diunduh dari [rilis resmi DBWox](https://github.com/takatws/dbwox/releases/tag/v1.0.3):
+
+1. Di **Downloads / Unduhan** Edge, buka menu **⋯** pada file → **Keep / Simpan** → **Show more / Tampilkan lebih banyak** (jika muncul) → **Keep anyway / Tetap simpan**. Nama opsi dapat berbeda menurut versi/bahasa Edge dan mungkin tidak tersedia pada perangkat yang dikelola organisasi. Biarkan SmartScreen tetap aktif.
+2. Unduh [SHA256SUMS.txt](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt) dari rilis yang sama, lalu jalankan di PowerShell:
+
+   ```powershell
+   Get-FileHash -LiteralPath "$env:USERPROFILE\Downloads\DBWox-1.0.3.exe" -Algorithm SHA256
+   ```
+
+3. Cocokkan seluruh nilai `Hash` dengan baris `DBWox-1.0.3.exe` dalam `SHA256SUMS.txt` (huruf besar/kecil tidak berpengaruh). Sesuaikan path jika lokasi unduhan berbeda atau Edge menambahkan `(1)` pada nama file. Jika nilainya berbeda, jangan jalankan file; unduh ulang dari rilis resmi. Checksum yang cocok memastikan integritas file, bukan jaminan bahwa perangkat lunak bebas bahaya.
+
 ### Pembaruan dari versi 1.0.2 dan sebelumnya
 
 **Pengguna DBWox 1.0.2 dan sebelumnya perlu memperbarui secara manual ke 1.0.3.** Fitur **Help > Check for Updates... baru tersedia mulai versi 1.0.3**.
@@ -70,6 +85,21 @@ DBWox 1.0.3 improves table structure management, API Services, Postman integrati
 - **Linux:** extract `DBWox-1.0.3-linux-distribution.zip`, install a desktop-capable JDK 26+, then run `bash dbwox.sh`.
 - Save your work and close DBWox before upgrading. Extract portable packages into a new folder to avoid mixing library versions.
 - Verify downloads using `SHA256SUMS.txt`. `update-manifest.json` records application/dependency versions, platforms, package sizes, and SHA-256 hashes.
+
+### Microsoft Edge: “isn't commonly downloaded”
+
+This SmartScreen message means the file has not established sufficient download reputation; it does not by itself mean malware was detected. A newly rebuilt installer may trigger it, and DBWox currently uses a self-signed certificate. [Microsoft explanation](https://support.microsoft.com/en-us/edge/how-can-smartscreen-help-protect-me-in-microsoft-edge).
+
+For a file downloaded from the [official DBWox release](https://github.com/takatws/dbwox/releases/tag/v1.0.3):
+
+1. In Edge **Downloads**, open the file's **⋯** menu → **Keep** → **Show more** (if shown) → **Keep anyway**. Labels may vary by Edge version/language; these options may be unavailable on managed devices. Leave SmartScreen enabled.
+2. Download [SHA256SUMS.txt](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt) from the same release and run this in PowerShell:
+
+   ```powershell
+   Get-FileHash -LiteralPath "$env:USERPROFILE\Downloads\DBWox-1.0.3.exe" -Algorithm SHA256
+   ```
+
+3. Compare the entire `Hash` value with the entry for `DBWox-1.0.3.exe` in `SHA256SUMS.txt` (letter case does not matter). Adjust the path if you saved elsewhere or Edge added `(1)` to the filename. If the values differ, do not run the file; download it again from the official release. A matching checksum confirms file integrity, not a guarantee that software is harmless.
 
 ### Updating from version 1.0.2 and earlier
 
