@@ -5,7 +5,7 @@
 
 **Aplikasi desktop database modern, SQL workspace, AI Assistant, GIS Viewer, dan platform pembuat kode API.**
 
-[![Rilis](https://img.shields.io/badge/rilis-v1.0.2-2ea44f?style=flat-square)](https://github.com/takatws/dbwox/releases/tag/v1.0.2)
+[![Rilis](https://img.shields.io/badge/rilis-v1.0.3-2ea44f?style=flat-square)](https://github.com/takatws/dbwox/releases/tag/v1.0.3)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D4?style=flat-square)](#persyaratan-sistem)
 [![Java](https://img.shields.io/badge/runtime-Java%2026%2B-E76F00?style=flat-square&logo=openjdk)](https://adoptium.net/)
 [![Database](https://img.shields.io/badge/database-JDBC%20%2B%20DuckDB-336791?style=flat-square)](#dukungan-database)
@@ -31,21 +31,23 @@ DbWox menyediakan antarmuka desktop yang nyaman digunakan dalam mode gelap maupu
   </tr>
 </table>
 
-## DBWox 1.0.2
+## DBWox 1.0.3
 
-**DBWox 1.0.2 — Yang Baru**
+**Yang baru**
 
-- **Query Editor:** SQL Outline, expand/collapse query, autocomplete lebih lengkap, serta dukungan file SQL besar.
-- **SQL Problems:** validasi tabel/kolom, deteksi kolom ambigu, dan quick fix melalui intentionBulb atau **Alt+Enter**.
-- **Database Explorer:** mode verbose dengan detail kolom, keys, dan indexes; refresh background serta penyimpanan posisi treeview.
-- **Pencarian:** Find Usages, Search Database Objects, panel Property, dan navigasi langsung ke objek.
-- **Export/Import:** Function Mapping berbasis CSV, perluasan terjemahan view dan CTE, serta pemilihan dependensi view.
-- **SQL Dump:** cakupan objek lebih lengkap, pengurutan dependensi, dan format routine yang lebih rapi.
-- **Optimizer & Tampilan:** skor dan rekomendasi Before/After, penyempurnaan tema Light/Dark, preview SQL berwarna, dan splash screen baru.
+- **Desain tabel:** New/Modify Table berbasis form dan SQL Preview untuk engine yang didukung, dengan batasan sesuai masing-masing engine.
+- **Database Explorer:** penyempurnaan mode verbose, pemuatan metadata, Browse Data, dan Describe.
+- **API Services:** perbaikan konfigurasi JWT, Scan & Detect, preview resource, dan filter relasi child.
+- **Postman:** kirim collection langsung, buat/pilih workspace, refresh daftar workspace, serta coba ulang pembuatan workspace tanpa kehilangan isian.
+- **Lingkungan lokal:** Local Database Configuration dan Docker Configuration.
+- **Progres & update:** progres di statusbar MainUI, perbaikan pembatalan export, serta unduhan update dengan validasi manifest kompatibilitas dan SHA-256.
+- **Paket distribusi:** 137 dependencies runtime telah diverifikasi; JAR lama dan pengujian tidak disertakan dalam folder lib.
 
-*Dukungan lintas database mengikuti kemampuan engine dan izin akses metadata.*
+**Unduh 1.0.3:** [Installer Windows](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) · [ZIP macOS](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) · [ZIP Linux](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip)
 
-**[Unduh DBWox 1.0.2 untuk Windows](https://github.com/takatws/dbwox/releases/download/v1.0.2/DBWox-1.0.2.exe)** · [Detail rilis](https://github.com/takatws/dbwox/releases/tag/v1.0.2)
+[Detail rilis](https://github.com/takatws/dbwox/releases/tag/v1.0.3) · [Checksum SHA-256](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt) · [Manifest update](https://github.com/takatws/dbwox/releases/download/v1.0.3/update-manifest.json)
+
+Windows menyertakan Java dan memakai installer self-signed. macOS/Linux berupa paket portabel yang membutuhkan **JDK 26+**; belum diuji berjalan langsung pada kedua sistem operasi tersebut. Simpan pekerjaan dan tutup DBWox sebelum upgrade; ekstrak ZIP ke folder baru.
 
 ## Fitur Utama
 
@@ -89,14 +91,14 @@ AI Assistant dirancang sebagai teman database untuk sesi Query Editor aktif. AI 
 
 ### Windows
 
-1. Buka [rilis terbaru](https://github.com/takatws/dbwox/releases/tag/v1.0.2).
-2. Unduh file `DBWox-1.0.2.exe`.
+1. Buka [rilis terbaru](https://github.com/takatws/dbwox/releases/tag/v1.0.3).
+2. Unduh file `DBWox-1.0.3.exe`.
 3. Jalankan installer dan ikuti wizard instalasi.
-4. Jika Windows menampilkan peringatan sertifikat self-signed, instal file `.cer` hanya jika installer berasal dari sumber release yang tepercaya.
+4. Installer menggunakan sertifikat self-signed sehingga Windows dapat menampilkan peringatan penerbit. Verifikasi unduhan menggunakan SHA256SUMS.txt pada rilis ini.
 
 ### macOS
 
-**[Unduh DBWox 1.0.2 untuk macOS (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.2/DBWox-1.0.2-macos-distribution.zip)**
+**[Unduh DBWox 1.0.3 untuk macOS (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip)**
 
 1. Instal **Java JDK 26 atau lebih baru** sesuai Mac Anda: **ARM64/aarch64** untuk Apple Silicon, atau **x64/x86_64** untuk Intel. Java belum disertakan dalam ZIP ini.
 2. Ekstrak seluruh ZIP dan simpan JAR, folder `lib`, serta skrip dalam satu folder.
@@ -115,7 +117,7 @@ Opsional: jalankan `bash build-macos.sh` **di Mac dengan JDK lengkap** untuk mem
 
 ### Linux
 
-**[Unduh DBWox 1.0.2 untuk Linux (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.2/DBWox-1.0.2-linux-distribution.zip)**
+**[Unduh DBWox 1.0.3 untuk Linux (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip)**
 
 1. Instal **Java 26 atau lebih baru (JDK desktop, bukan headless-only)** sesuai prosesor: **x86_64** atau **ARM64/aarch64**. Java belum disertakan dalam ZIP ini.
 2. Ekstrak seluruh ZIP dan simpan JAR, folder `lib`, serta launcher dalam satu folder.
@@ -137,7 +139,7 @@ Paket ini berupa ZIP portable, **bukan installer DEB/RPM**. Packaging dan sintak
 - Windows 10 atau Windows 11 64-bit untuk installer resmi Windows.
 - Distribusi Linux dengan Java 26+.
 - macOS dengan Java 26+.
-- Java 26 atau versi lebih baru untuk JAR 1.0.2; installer Windows menyertakan runtime.
+- Java 26 atau versi lebih baru untuk JAR 1.0.3; installer Windows menyertakan runtime.
 - JDBC driver untuk setiap database yang ingin digunakan.
 - Akses jaringan ke database dan server SSH jika diperlukan.
 
@@ -174,7 +176,7 @@ mvn clean package
 
 ## Catatan Rilis
 
-Lihat [RELEASE-NOTES-1.0.2.md](RELEASE-NOTES-1.0.2.md) untuk catatan rilis 1.0.2 dalam dua bahasa. Untuk rilis sebelumnya, lihat [readme-1.0.1.md](readme-1.0.1.md).
+Lihat [RELEASE-NOTES-1.0.3.md](RELEASE-NOTES-1.0.3.md) untuk catatan rilis 1.0.3 dalam dua bahasa. Untuk rilis sebelumnya, lihat [readme-1.0.1.md](readme-1.0.1.md).
 
 ## Kontribusi
 

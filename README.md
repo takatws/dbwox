@@ -5,7 +5,7 @@
 
 **A modern desktop database client, SQL workspace, AI assistant, GIS viewer, and API code-generation platform.**
 
-[![Release](https://img.shields.io/badge/release-v1.0.2-2ea44f?style=flat-square)](https://github.com/takatws/dbwox/releases/tag/v1.0.2)
+[![Release](https://img.shields.io/badge/release-v1.0.3-2ea44f?style=flat-square)](https://github.com/takatws/dbwox/releases/tag/v1.0.3)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D4?style=flat-square)](#system-requirements)
 [![Java](https://img.shields.io/badge/runtime-Java%2026%2B-E76F00?style=flat-square&logo=openjdk)](https://adoptium.net/)
 [![Database](https://img.shields.io/badge/database-JDBC%20%2B%20DuckDB-336791?style=flat-square)](#database-support)
@@ -31,21 +31,23 @@ DbWox provides a comfortable dark and light desktop interface for database work.
   </tr>
 </table>
 
-## DBWox 1.0.2
+## DBWox 1.0.3
 
-**DBWox 1.0.2 — What's New**
+**What's new**
 
-- **Query Editor:** SQL Outline, query folding, expanded autocomplete, and large SQL file support.
-- **SQL Problems:** table/column validation, ambiguous column detection, and quick fixes through intentionBulb or **Alt+Enter**.
-- **Database Explorer:** verbose mode with columns, keys, and indexes; background refresh and saved tree state.
-- **Search:** Find Usages, Search Database Objects, a Property panel, and direct object navigation.
-- **Export/Import:** CSV-based Function Mapping, extended view and CTE translation, and view dependency selection.
-- **SQL Dump:** broader object coverage, dependency ordering, and cleaner routine formatting.
-- **Optimizer & Appearance:** Before/After scores and recommendations, improved Light/Dark themes, syntax-colored SQL previews, and an updated splash screen.
+- **Table designer:** form-based New/Modify Table and SQL Preview across supported engines, with engine-specific limitations.
+- **Database Explorer:** improved verbose mode, metadata loading, Browse Data, and Describe.
+- **API Services:** improved JWT configuration, Scan & Detect, resource previews, and child relationship filtering.
+- **Postman:** send collections directly, create/select workspaces, refresh workspace lists, and retry failed workspace creation without losing input.
+- **Local environments:** Local Database Configuration and Docker Configuration.
+- **Progress & updates:** MainUI statusbar progress, improved export cancellation, and update downloads validated against a compatibility manifest and SHA-256.
+- **Packaging:** 137 runtime dependencies verified; stale and test JARs excluded from the lib folder.
 
-*Cross-database support depends on engine capabilities and metadata access permissions.*
+**Download 1.0.3:** [Windows installer](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) · [macOS ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) · [Linux ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip)
 
-**[Download DBWox 1.0.2 for Windows](https://github.com/takatws/dbwox/releases/download/v1.0.2/DBWox-1.0.2.exe)** · [Release details](https://github.com/takatws/dbwox/releases/tag/v1.0.2)
+[Release details](https://github.com/takatws/dbwox/releases/tag/v1.0.3) · [SHA-256 checksums](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt) · [Update manifest](https://github.com/takatws/dbwox/releases/download/v1.0.3/update-manifest.json)
+
+Windows includes Java and uses a self-signed installer. macOS/Linux are portable packages requiring **JDK 26+**; execution on those operating systems has not yet been tested. Save your work and close DBWox before upgrading; extract ZIP packages into a new folder.
 
 ## Highlights
 
@@ -89,14 +91,14 @@ The AI Assistant is designed as a database companion for the active Query Editor
 
 ### Windows
 
-1. Open the [latest release](https://github.com/takatws/dbwox/releases/tag/v1.0.2).
-2. Download `DBWox-1.0.2.exe`.
+1. Open the [latest release](https://github.com/takatws/dbwox/releases/tag/v1.0.3).
+2. Download `DBWox-1.0.3.exe`.
 3. Run the installer and follow the setup wizard.
-4. If Windows displays a warning for the self-signed certificate, install the included `.cer` certificate only when the installer was downloaded from a trusted release source.
+4. The installer uses a self-signed certificate, so Windows may display a publisher warning. Verify the download using SHA256SUMS.txt from this release.
 
 ### macOS
 
-**[Download DBWox 1.0.2 for macOS (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.2/DBWox-1.0.2-macos-distribution.zip)**
+**[Download DBWox 1.0.3 for macOS (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip)**
 
 1. Install **Java JDK 26 or newer** for your Mac: **ARM64/aarch64** for Apple Silicon, or **x64/x86_64** for Intel. Java is not bundled in this ZIP.
 2. Extract the entire ZIP and keep the JAR, `lib` folder, and scripts together.
@@ -115,7 +117,7 @@ Optional: run `bash build-macos.sh` **on a Mac with a full JDK** to create an un
 
 ### Linux
 
-**[Download DBWox 1.0.2 for Linux (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.2/DBWox-1.0.2-linux-distribution.zip)**
+**[Download DBWox 1.0.3 for Linux (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip)**
 
 1. Install **Java 26 or newer (desktop JDK, not headless-only)** matching your processor: **x86_64** or **ARM64/aarch64**. Java is not bundled in this ZIP.
 2. Extract the entire ZIP, keeping the JAR, `lib` folder, and launcher together.
@@ -137,7 +139,7 @@ This is a portable ZIP, **not a DEB/RPM installer**. Packaging and launcher synt
 - Windows 10 or Windows 11, 64-bit, for the official Windows installer.
 - Linux distribution with a supported Java 26+ runtime.
 - macOS with a supported Java 26+ runtime.
-- Java 26 or newer for the 1.0.2 JAR; the Windows installer bundles its runtime.
+- Java 26 or newer for the 1.0.3 JAR; the Windows installer bundles its runtime.
 - A JDBC driver for each database engine you want to connect to.
 - Network access to remote databases and SSH servers when applicable.
 
@@ -172,7 +174,7 @@ cargo build
 
 ## Release Notes
 
-See [RELEASE-NOTES-1.0.2.md](RELEASE-NOTES-1.0.2.md) for the bilingual 1.0.2 release notes. For the previous release, see [readme-1.0.1.md](readme-1.0.1.md).
+See [RELEASE-NOTES-1.0.3.md](RELEASE-NOTES-1.0.3.md) for the bilingual 1.0.3 release notes. For the previous release, see [readme-1.0.1.md](readme-1.0.1.md).
 
 ## Contributing
 
