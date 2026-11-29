@@ -41,9 +41,27 @@ DbWox menyediakan antarmuka desktop yang nyaman digunakan dalam mode gelap maupu
 - **Postman:** kirim collection langsung, buat/pilih workspace, refresh daftar workspace, serta coba ulang pembuatan workspace tanpa kehilangan isian.
 - **Lingkungan lokal:** Local Database Configuration dan Docker Configuration.
 - **Progres & update:** progres di statusbar MainUI, perbaikan pembatalan export, serta unduhan update dengan validasi manifest kompatibilitas dan SHA-256.
-- **Paket distribusi:** 137 dependencies runtime telah diverifikasi; JAR lama dan pengujian tidak disertakan dalam folder lib.
+- **Paket distribusi:** 97 library inti disertakan; duplikasi fat JAR dihapus. Dependencies opsional diunduh sesuai kebutuhan; JAR lama dan pengujian tidak ikut terpaket.
 
-**Unduh 1.0.3:** [Installer Windows](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) · [ZIP macOS](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) · [ZIP Linux](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip)
+**Paket diperbarui — 29 November 2026**
+
+| Platform | Paket | Ukuran unduhan |
+|---|---|---|
+| Windows x64 | [Installer](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) | 122,6 MB (122.594.464 byte) |
+| macOS Intel / Apple Silicon | [ZIP portabel](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) | 72,2 MB (72.204.112 byte) |
+| Linux x64 / ARM64 | [ZIP portabel](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip) | 72,2 MB (72.213.508 byte) |
+
+Ukuran menggunakan MB desimal (1 MB = 1.000.000 byte), belum termasuk dependencies yang diunduh kemudian.
+
+### Dependencies sesuai kebutuhan (on-demand)
+
+Driver JDBC otomatis diunduh saat diperlukan untuk database engine yang dipilih. Library Docker, Microsoft Access, DBF, dan JSqlParser juga diunduh ketika fitur terkait pertama kali digunakan. Unduhan diverifikasi dengan checksum dan disimpan dalam cache lokal untuk digunakan kembali. Koneksi internet diperlukan saat unduhan pertama setiap dependency; library yang sudah diunduh dapat digunakan kembali tanpa mengunduh ulang. Paket menyertakan library inti yang diperlukan untuk menjalankan DBWox.
+
+### Sudah memakai build 1.0.3 lama?
+
+**Unduh ulang paket terbaru secara manual melalui tautan di atas.** Nomor versi paket tetap **1.0.3**, sehingga Check for Updates tidak akan mengenali build 1.0.3 lama sebagai versi yang tertinggal. Simpan pekerjaan, cadangkan konfigurasi/workspace, dan tutup DBWox sebelum memasang. Ekstrak ZIP ke folder baru agar library lama tidak tertinggal. Gunakan file SHA-256 di bawah untuk memverifikasi unduhan terbaru.
+
+Build terbaru menyediakan **Settings & Options > General > Automatic Updates**: aktif/nonaktifkan pengecekan background dan pilih interval 1, 3, 6, 12, atau 24 jam (default aktif setiap 6 jam). Notifikasi membuka dialog update jika tersedia versi lebih baru; pemasangan tetap dilakukan secara manual.
 
 [Detail rilis](https://github.com/takatws/dbwox/releases/tag/v1.0.3) · [Checksum SHA-256](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt) · [Manifest update](https://github.com/takatws/dbwox/releases/download/v1.0.3/update-manifest.json)
 

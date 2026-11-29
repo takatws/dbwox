@@ -41,9 +41,27 @@ DbWox provides a comfortable dark and light desktop interface for database work.
 - **Postman:** send collections directly, create/select workspaces, refresh workspace lists, and retry failed workspace creation without losing input.
 - **Local environments:** Local Database Configuration and Docker Configuration.
 - **Progress & updates:** MainUI statusbar progress, improved export cancellation, and update downloads validated against a compatibility manifest and SHA-256.
-- **Packaging:** 137 runtime dependencies verified; stale and test JARs excluded from the lib folder.
+- **Packaging:** 97 core libraries bundled; fat-JAR duplication removed. Optional dependencies download on demand; stale and test JARs are excluded.
 
-**Download 1.0.3:** [Windows installer](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) · [macOS ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) · [Linux ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip)
+**Refreshed downloads — November 29, 2026**
+
+| Platform | Package | Download size |
+|---|---|---|
+| Windows x64 | [Installer](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) | 122.6 MB (122,594,464 bytes) |
+| macOS Intel / Apple Silicon | [Portable ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) | 72.2 MB (72,204,112 bytes) |
+| Linux x64 / ARM64 | [Portable ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip) | 72.2 MB (72,213,508 bytes) |
+
+Sizes use decimal MB (1 MB = 1,000,000 bytes) and exclude dependencies downloaded later.
+
+### On-demand dependencies
+
+JDBC drivers download automatically when needed for the selected database engine. Docker, Microsoft Access, DBF and JSqlParser libraries also download when the corresponding feature is first used. Downloads are checksum-verified and cached locally for reuse. Internet access is required for the initial download of each dependency; previously downloaded libraries can be reused without downloading them again. The installer includes the core libraries required to start DBWox.
+
+### Already using an earlier 1.0.3 build?
+
+**Download the refreshed package manually using the links above.** These packages retain version **1.0.3**, so Check for Updates will not identify an earlier 1.0.3 build as outdated. Save your work, back up your configuration/workspaces, and close DBWox before installing. Extract ZIP packages into a new folder to avoid retaining old libraries. Use the SHA-256 file below to verify the refreshed download.
+
+The refreshed build includes **Settings & Options > General > Automatic Updates**: enable/disable background checks and select a 1, 3, 6, 12 or 24-hour interval (enabled every 6 hours by default). A notification opens the update dialog when a newer version is available; installation remains manual.
 
 [Release details](https://github.com/takatws/dbwox/releases/tag/v1.0.3) · [SHA-256 checksums](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt) · [Update manifest](https://github.com/takatws/dbwox/releases/download/v1.0.3/update-manifest.json)
 

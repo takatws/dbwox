@@ -2,6 +2,14 @@
 
 DBWox 1.0.3 menghadirkan peningkatan pengelolaan struktur tabel, API Services, integrasi Postman, dan pengalaman penggunaan.
 
+### Paket diperbarui — 29 November 2026
+- Paket lebih kecil: Windows sekitar 122,6 MB; macOS/Linux sekitar 72,2 MB per paket. Duplikasi fat JAR dihapus; hanya 97 library inti ikut terpaket.
+- Driver JDBC diunduh sesuai database engine saat diperlukan. Library Docker, Access, DBF, dan JSqlParser juga diunduh saat fitur terkait digunakan, diverifikasi checksum, lalu disimpan dalam cache lokal.
+- Pengecekan update otomatis berjalan di background dan menampilkan notifikasi kanan bawah yang membuka dialog update saat diklik.
+- **Settings & Options > General > Automatic Updates** menyediakan SlideToggleSwitch dan interval 1, 3, 6, 12, atau 24 jam (default aktif setiap 6 jam). Save & Apply langsung berlaku dan tersimpan setelah restart; Cancel tidak mengubah pengaturan.
+- Manifest gabungan mencakup Windows x64 serta paket portable macOS/Linux x64 dan ARM64. Internet diperlukan untuk unduhan dependency pertama; Java 26+ diperlukan untuk paket macOS/Linux.
+- Karena paket diperbarui dengan nomor versi yang sama, pengguna yang sudah memakai build 1.0.3 lama perlu mengunduh ulang secara manual; pemeriksaan versi tidak akan menganggapnya versi lebih baru.
+
 ### Perubahan utama
 - New Table / Modify Table berbasis form dengan SQL Preview untuk PostgreSQL, SQL Server, MySQL/MariaDB, Oracle, H2, DuckDB, DB2, ClickHouse, Microsoft Access, dan DBF. Operasi yang tersedia mengikuti batasan engine dan driver.
 - Perbaikan Database Explorer, tampilan verbose, pemuatan koneksi bertahap, metadata, Browse Data, dan Describe.
@@ -36,6 +44,14 @@ Build dan pemeriksaan checksum/dependencies berhasil. Paket macOS/Linux belum di
 ## English
 
 DBWox 1.0.3 improves table structure management, API Services, Postman integration, and usability.
+
+### Refreshed packages — November 29, 2026
+- Smaller packages: approximately 122.6 MB for Windows and 72.2 MB each for macOS/Linux. Fat-JAR duplication removed; only 97 core libraries are bundled.
+- JDBC drivers download when needed for the selected database engine. Docker, Access, DBF and JSqlParser libraries also download on first feature use, with checksum verification and local caching.
+- Background update checks show a bottom-right notification; clicking it opens the update dialog.
+- **Settings & Options > General > Automatic Updates** provides a SlideToggleSwitch and 1, 3, 6, 12 or 24-hour intervals (enabled every 6 hours by default). Save & Apply takes effect immediately and persists across restarts; Cancel preserves existing preferences.
+- The combined manifest covers Windows x64 and portable macOS/Linux x64 and ARM64. Internet is required for initial dependency downloads; macOS/Linux packages require Java 26+.
+- These refreshed packages keep version 1.0.3. Users of an earlier 1.0.3 build must download them manually; version checks will not treat the same version as a newer release.
 
 ### Highlights
 - Form-based New Table / Modify Table with SQL Preview for PostgreSQL, SQL Server, MySQL/MariaDB, Oracle, H2, DuckDB, DB2, ClickHouse, Microsoft Access, and DBF. Available operations depend on engine and driver capabilities.
