@@ -49,6 +49,14 @@ DbWox provides a comfortable dark and light desktop interface for database work.
 
 Windows includes Java and uses a self-signed installer. macOS/Linux are portable packages requiring **JDK 26+**; execution on those operating systems has not yet been tested. Save your work and close DBWox before upgrading; extract ZIP packages into a new folder.
 
+### Updating from version 1.0.2 and earlier
+
+**DBWox 1.0.2 users need to update manually to 1.0.3.** **Help > Check for Updates... is available starting with version 1.0.3**, so it cannot be used from version 1.0.2 or earlier.
+
+Download the 1.0.3 package for your operating system using the links above, save your work, back up your configuration/workspaces, and close DBWox before installing. On Windows, if the installer asks you to remove the previous version, uninstall the old application first and then run the 1.0.3 installer. Extract ZIP packages into a new folder.
+
+We apologize for the inconvenience of this manual update. Starting with version 1.0.3, Check for Updates helps you check for and download subsequent releases; installation remains manual.
+
 ## Highlights
 
 - SQL Query Editor with syntax highlighting, auto-completion, query history, recent files, and multi-result navigation.

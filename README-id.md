@@ -49,6 +49,14 @@ DbWox menyediakan antarmuka desktop yang nyaman digunakan dalam mode gelap maupu
 
 Windows menyertakan Java dan memakai installer self-signed. macOS/Linux berupa paket portabel yang membutuhkan **JDK 26+**; belum diuji berjalan langsung pada kedua sistem operasi tersebut. Simpan pekerjaan dan tutup DBWox sebelum upgrade; ekstrak ZIP ke folder baru.
 
+### Pembaruan dari versi 1.0.2 dan sebelumnya
+
+**Pengguna DBWox 1.0.2 perlu memperbarui secara manual ke 1.0.3.** Fitur **Help > Check for Updates... baru tersedia mulai versi 1.0.3**, sehingga belum dapat digunakan dari versi 1.0.2 atau sebelumnya.
+
+Unduh paket 1.0.3 untuk sistem operasi Anda melalui tautan di atas, simpan pekerjaan, cadangkan konfigurasi/workspace, lalu tutup DBWox sebelum memasang versi baru. Untuk Windows, jika installer meminta penghapusan versi lama, uninstall aplikasi lama terlebih dahulu lalu jalankan installer 1.0.3. Untuk paket ZIP, ekstrak ke folder baru.
+
+Mohon maaf atas ketidaknyamanan proses pembaruan manual ini. Mulai versi 1.0.3, Check for Updates membantu memeriksa dan mengunduh rilis berikutnya; pemasangan tetap dilakukan secara manual.
+
 ## Fitur Utama
 
 - Query Editor dengan syntax highlighting, auto-complete, riwayat query, recent files, dan navigasi multi-result.
