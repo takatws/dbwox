@@ -117,10 +117,24 @@ The AI Assistant is designed as a database companion for the active Query Editor
 
 ### Windows
 
-1. Open the [latest release](https://github.com/takatws/dbwox/releases/tag/v1.0.3).
-2. Download `DBWox-1.0.3.exe`.
-3. Run the installer and follow the setup wizard.
-4. The installer uses a self-signed certificate, so Windows may display a publisher warning. Verify the download using SHA256SUMS.txt from this release.
+1. Open the [official release](https://github.com/takatws/dbwox/releases/tag/v1.0.3) and download `DBWox-1.0.3.exe`.
+2. If Edge displays the warning below, follow the steps to keep the file and verify its checksum before opening it.
+3. Run the installer and follow the setup wizard. The installer uses a self-signed certificate, so Windows may also display a publisher warning.
+
+#### Microsoft Edge: “isn't commonly downloaded”
+
+This SmartScreen message means the file has not established sufficient download reputation; it does not by itself mean malware was detected. A newly rebuilt installer may trigger it, and DBWox currently uses a self-signed certificate. [Microsoft explanation](https://support.microsoft.com/en-us/edge/how-can-smartscreen-help-protect-me-in-microsoft-edge).
+
+For a file downloaded from the official release above:
+
+1. In Edge **Downloads**, open the file's **⋯** menu → **Keep** → **Show more** (if shown) → **Keep anyway**. Labels may vary by Edge version/language; these options may be unavailable on managed devices. Leave SmartScreen enabled.
+2. Download [SHA256SUMS.txt](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt) from the same release and run this in PowerShell:
+
+   ```powershell
+   Get-FileHash -LiteralPath "$env:USERPROFILE\Downloads\DBWox-1.0.3.exe" -Algorithm SHA256
+   ```
+
+3. Compare the entire `Hash` value with the entry for `DBWox-1.0.3.exe` in `SHA256SUMS.txt` (letter case does not matter). Adjust the path if you saved elsewhere or Edge added `(1)` to the filename. If the values differ, do not run the file; download it again from the official release. A matching checksum confirms file integrity, not a guarantee that software is harmless.
 
 ### macOS
 

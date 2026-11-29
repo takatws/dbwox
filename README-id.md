@@ -117,10 +117,24 @@ AI Assistant dirancang sebagai teman database untuk sesi Query Editor aktif. AI 
 
 ### Windows
 
-1. Buka [rilis terbaru](https://github.com/takatws/dbwox/releases/tag/v1.0.3).
-2. Unduh file `DBWox-1.0.3.exe`.
-3. Jalankan installer dan ikuti wizard instalasi.
-4. Installer menggunakan sertifikat self-signed sehingga Windows dapat menampilkan peringatan penerbit. Verifikasi unduhan menggunakan SHA256SUMS.txt pada rilis ini.
+1. Buka [rilis resmi](https://github.com/takatws/dbwox/releases/tag/v1.0.3) dan unduh `DBWox-1.0.3.exe`.
+2. Jika Edge menampilkan peringatan berikut, ikuti langkah menyimpan file dan memverifikasi checksum sebelum membukanya.
+3. Jalankan installer dan ikuti wizard instalasi. Installer memakai sertifikat self-signed sehingga Windows juga dapat menampilkan peringatan penerbit.
+
+#### Microsoft Edge: “isn't commonly downloaded”
+
+Pesan SmartScreen ini berarti file belum memiliki reputasi unduhan yang cukup; pesan tersebut sendiri bukan berarti malware telah terdeteksi. Installer yang baru dibangun ulang dapat memunculkannya, dan DBWox saat ini memakai sertifikat self-signed. [Penjelasan Microsoft](https://support.microsoft.com/en-us/edge/how-can-smartscreen-help-protect-me-in-microsoft-edge).
+
+Untuk file yang diunduh dari rilis resmi di atas:
+
+1. Di **Downloads / Unduhan** Edge, buka menu **⋯** pada file → **Keep / Simpan** → **Show more / Tampilkan lebih banyak** (jika muncul) → **Keep anyway / Tetap simpan**. Nama opsi dapat berbeda menurut versi/bahasa Edge dan mungkin tidak tersedia pada perangkat yang dikelola organisasi. Biarkan SmartScreen tetap aktif.
+2. Unduh [SHA256SUMS.txt](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt) dari rilis yang sama, lalu jalankan di PowerShell:
+
+   ```powershell
+   Get-FileHash -LiteralPath "$env:USERPROFILE\Downloads\DBWox-1.0.3.exe" -Algorithm SHA256
+   ```
+
+3. Cocokkan seluruh nilai `Hash` dengan baris `DBWox-1.0.3.exe` dalam `SHA256SUMS.txt` (huruf besar/kecil tidak berpengaruh). Sesuaikan path jika lokasi unduhan berbeda atau Edge menambahkan `(1)` pada nama file. Jika nilainya berbeda, jangan jalankan file; unduh ulang dari rilis resmi. Checksum yang cocok memastikan integritas file, bukan jaminan bahwa perangkat lunak bebas bahaya.
 
 ### macOS
 
