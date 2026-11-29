@@ -20,6 +20,14 @@ DBWox 1.0.3 menghadirkan peningkatan pengelolaan struktur tabel, API Services, i
 - Simpan pekerjaan dan tutup DBWox sebelum upgrade. Ekstrak ZIP ke folder baru agar tidak mencampur library versi lama.
 - Verifikasi file dengan `SHA256SUMS.txt`. `update-manifest.json` memuat versi aplikasi, dependencies, platform, ukuran, dan SHA-256 paket.
 
+### Pembaruan dari versi 1.0.2 dan sebelumnya
+
+**Pengguna DBWox 1.0.2 dan sebelumnya perlu memperbarui secara manual ke 1.0.3.** Fitur **Help > Check for Updates... baru tersedia mulai versi 1.0.3**.
+
+Unduh paket 1.0.3 sesuai sistem operasi Anda, simpan pekerjaan, cadangkan konfigurasi/workspace, lalu tutup DBWox sebelum memasang versi baru. Untuk Windows, jika installer meminta penghapusan versi lama, uninstall aplikasi lama terlebih dahulu lalu jalankan installer 1.0.3. Untuk paket ZIP, ekstrak ke folder baru.
+
+Mohon maaf atas ketidaknyamanan proses pembaruan manual ini. Mulai versi 1.0.3, Check for Updates membantu memeriksa dan mengunduh rilis berikutnya; pemasangan tetap dilakukan secara manual.
+
 ### Catatan validasi
 Build dan pemeriksaan checksum/dependencies berhasil. Paket macOS/Linux belum diuji langsung pada sistem operasi tersebut. Dukungan Modify Table tidak mencakup semua fitur ALTER TABLE; Access dan format DBF tertentu memiliki pembatasan. Updater saat ini mengunduh paket lengkap untuk dipasang pengguna, bukan memasang update otomatis.
 
@@ -46,6 +54,14 @@ DBWox 1.0.3 improves table structure management, API Services, Postman integrati
 - **Linux:** extract `DBWox-1.0.3-linux-distribution.zip`, install a desktop-capable JDK 26+, then run `bash dbwox.sh`.
 - Save your work and close DBWox before upgrading. Extract portable packages into a new folder to avoid mixing library versions.
 - Verify downloads using `SHA256SUMS.txt`. `update-manifest.json` records application/dependency versions, platforms, package sizes, and SHA-256 hashes.
+
+### Updating from version 1.0.2 and earlier
+
+**DBWox 1.0.2 and earlier users need to update manually to 1.0.3.** **Help > Check for Updates... is available starting with version 1.0.3**.
+
+Download the 1.0.3 package for your operating system, save your work, back up your configuration/workspaces, and close DBWox before installing. On Windows, if the installer asks you to remove the previous version, uninstall the old application first and then run the 1.0.3 installer. Extract ZIP packages into a new folder.
+
+We apologize for the inconvenience of this manual update. Starting with version 1.0.3, Check for Updates helps you check for and download subsequent releases; installation remains manual.
 
 ### Validation notes
 Build and dependency/checksum checks passed. macOS/Linux execution has not been tested on those operating systems. Modify Table does not implement every ALTER TABLE feature; Access and some DBF formats have restrictions. The updater downloads complete packages for manual installation; it does not install updates automatically.
