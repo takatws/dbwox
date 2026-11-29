@@ -151,28 +151,6 @@ This is a portable ZIP, **not a DEB/RPM installer**. Packaging and launcher synt
 - A JDBC driver for each database engine you want to connect to.
 - Network access to remote databases and SSH servers when applicable.
 
-## Building from Source
-
-The desktop application is built with Maven:
-
-```powershell
-cd Source\java
-mvn clean package
-```
-
-The generated projects use their own build tools. For example:
-
-```powershell
-# Java
-mvn clean package
-
-# Rust
-cargo fmt
-cargo check
-cargo test
-cargo build
-```
-
 ## Security Notes
 
 - API endpoints can require JWT Bearer authentication.

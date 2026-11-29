@@ -151,30 +151,6 @@ Paket ini berupa ZIP portable, **bukan installer DEB/RPM**. Packaging dan sintak
 - JDBC driver untuk setiap database yang ingin digunakan.
 - Akses jaringan ke database dan server SSH jika diperlukan.
 
-## Build dari Source
-
-Aplikasi desktop dibangun menggunakan Maven:
-
-```powershell
-cd Source\java
-mvn clean package
-```
-
-Project hasil generate menggunakan build tool masing-masing. Contoh project Rust:
-
-```powershell
-cargo fmt
-cargo check
-cargo test
-cargo build
-```
-
-Contoh project Java:
-
-```powershell
-mvn clean package
-```
-
 ## Catatan Keamanan
 
 - Endpoint API dapat dilindungi menggunakan JWT Bearer authentication.
