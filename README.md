@@ -5,7 +5,7 @@
 
 **A modern desktop database client, SQL workspace, AI assistant, GIS viewer, and API code-generation platform.**
 
-[![Release](https://img.shields.io/badge/release-v1.0.3-2ea44f?style=flat-square)](https://github.com/takatws/dbwox/releases/tag/v1.0.3)
+[![Release](https://img.shields.io/badge/release-v1.0.5-2ea44f?style=flat-square)](https://github.com/takatws/dbwox/releases/tag/v1.0.5)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D4?style=flat-square)](#system-requirements)
 [![Java](https://img.shields.io/badge/runtime-Java%2026%2B-E76F00?style=flat-square&logo=openjdk)](https://adoptium.net/)
 [![Database](https://img.shields.io/badge/database-JDBC%20%2B%20DuckDB-336791?style=flat-square)](#database-support)
@@ -31,50 +31,43 @@ DbWox provides a comfortable dark and light desktop interface for database work.
   </tr>
 </table>
 
-## DBWox 1.0.3
+## DBWox 1.0.5
 
 **What's new**
 
-- **Windows setup icon:** the installer now displays the DBWox icon in Windows Explorer instead of the generic application icon. Windows download: **122.6 MB (122,552,480 bytes)**. The macOS and Linux packages are unchanged; the manifest and SHA-256 checksums have been refreshed.
-- **Table designer:** form-based New/Modify Table and SQL Preview across supported engines, with engine-specific limitations.
-- **Database Explorer:** improved verbose mode, metadata loading, Browse Data, and Describe.
-- **API Services:** improved JWT configuration, Scan & Detect, resource previews, and child relationship filtering.
-- **Postman:** send collections directly, create/select workspaces, refresh workspace lists, and retry failed workspace creation without losing input.
-- **Local environments:** Local Database Configuration and Docker Configuration.
-- **Progress & updates:** MainUI statusbar progress, improved export cancellation, and update downloads validated against a compatibility manifest and SHA-256.
-- **Packaging:** 97 core libraries bundled; fat-JAR duplication removed. Optional dependencies download on demand; stale and test JARs are excluded.
+- **SQLite:** file connections, table/view and function explorer, Describe Table/View, and table editing with transactional reconstruction and rollback. ATTACH databases are available within the same connection session; refresh the explorer after ATTACH/DETACH.
+- **Table designer:** engine-aware type, precision/scale and identity options; validated Add, Save Draft and Cancel actions.
+- **ER diagrams:** movable/resizable cards, zoom and scrolling, connectors to related column rows, relationship highlighting and tooltips, and theme-aware colors.
+- **AI panel:** clearer light/dark bubbles, syntax-highlighted code, full-response Copy, non-destructive SQL insertion, Gemini 503 retries, and progress feedback.
+- **Interface:** splash branding at the bottom left and a compact Exit dialog with ShimmerProgressBar, Retry and Exit without stopping.
+- **Packaging:** 97 core libraries bundled; JDBC drivers and optional libraries remain on-demand.
 
-**Refreshed downloads — November 29, 2026**
+**Downloads — December 3, 2026**
 
-| Platform | Package | Download size |
-|---|---|---|
-| Windows x64 | [Installer](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3.exe) | 122.6 MB (122,552,480 bytes) |
-| macOS Intel / Apple Silicon | [Portable ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) | 72.2 MB (72,204,112 bytes) |
-| Linux x64 / ARM64 | [Portable ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip) | 72.2 MB (72,213,508 bytes) |
+| Platform | Version | Package | Download size |
+|---|---|---|---|
+| Windows x64 | **1.0.5** | [Installer](https://github.com/takatws/dbwox/releases/download/v1.0.5/DBWox-1.0.5.exe) | 126.5 MB (126,529,696 bytes) |
+| macOS Intel / Apple Silicon | 1.0.3 | [Portable ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) | 72.2 MB (72,204,112 bytes) |
+| Linux x64 / ARM64 | 1.0.3 | [Portable ZIP](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip) | 72.2 MB (72,213,508 bytes) |
 
-Sizes use decimal MB (1 MB = 1,000,000 bytes) and exclude dependencies downloaded later.
+Version 1.0.5 is currently available for Windows only. macOS/Linux packages remain at 1.0.3 and do not include the 1.0.5 changes. Sizes use decimal MB and exclude later dependency downloads.
+
+[Windows 1.0.5 release](https://github.com/takatws/dbwox/releases/tag/v1.0.5) · [Windows SHA-256](https://github.com/takatws/dbwox/releases/download/v1.0.5/SHA256SUMS.txt) · [Windows update manifest](https://github.com/takatws/dbwox/releases/download/v1.0.5/update-manifest.json) · [macOS/Linux 1.0.3 checksums](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt)
 
 ### On-demand dependencies
 
-JDBC drivers download automatically when needed for the selected database engine. Docker, Microsoft Access, DBF and JSqlParser libraries also download when the corresponding feature is first used. Downloads are checksum-verified and cached locally for reuse. Internet access is required for the initial download of each dependency; previously downloaded libraries can be reused without downloading them again. The installer includes the core libraries required to start DBWox.
+JDBC drivers download when needed for the selected engine. Docker, Microsoft Access, DBF and JSqlParser libraries download on first use of their features. Downloads are SHA-256 verified and cached locally. Internet access is needed for the initial download; cached libraries can be reused. Windows includes Java; portable macOS/Linux packages require JDK 26+ and have not yet been tested directly on those operating systems.
 
-### Already using an earlier 1.0.3 build?
+### Updating
 
-**Download the refreshed package manually using the links above.** These packages retain version **1.0.3**, so Check for Updates will not identify an earlier 1.0.3 build as outdated. Save your work, back up your configuration/workspaces, and close DBWox before installing. Extract ZIP packages into a new folder to avoid retaining old libraries. Use the SHA-256 file below to verify the refreshed download.
+- **GitHub Windows installer 1.0.3:** use **Help > Check for Updates** to detect and download 1.0.5. Installing 1.0.4 first is not required; that number was used for a Microsoft Store package.
+- **Microsoft Store:** **Help > Updates in Microsoft Store** opens the Store. Updates follow the Store release schedule; the GitHub EXE does not upgrade the Store MSIX installation.
+- **Version 1.0.2 and earlier:** update manually using the package for your platform above. Check for Updates is available starting with 1.0.3. We apologize for the inconvenience. If the Windows installer requests removal of the previous version, uninstall it first, then install 1.0.5.
+- **macOS/Linux 1.0.3:** no 1.0.5 package is available yet. If replacing an older 1.0.3 build, download the 1.0.3 ZIP manually because the version number is unchanged.
 
-The refreshed build includes **Settings & Options > General > Automatic Updates**: enable/disable background checks and select a 1, 3, 6, 12 or 24-hour interval (enabled every 6 hours by default). A notification opens the update dialog when a newer version is available; installation remains manual.
+Save your work, back up configurations/workspaces and close DBWox before installing. Extract portable ZIPs into a new folder. Verify against the checksum file for the same release. The Windows installer uses a development self-signed certificate.
 
-[Release details](https://github.com/takatws/dbwox/releases/tag/v1.0.3) · [SHA-256 checksums](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt) · [Update manifest](https://github.com/takatws/dbwox/releases/download/v1.0.3/update-manifest.json)
-
-Windows includes Java and uses a self-signed installer. macOS/Linux are portable packages requiring **JDK 26+**; execution on those operating systems has not yet been tested. Save your work and close DBWox before upgrading; extract ZIP packages into a new folder.
-
-### Updating from version 1.0.2 and earlier
-
-**DBWox 1.0.2 users need to update manually to 1.0.3.** **Help > Check for Updates... is available starting with version 1.0.3**, so it cannot be used from version 1.0.2 or earlier.
-
-Download the 1.0.3 package for your operating system using the links above, save your work, back up your configuration/workspaces, and close DBWox before installing. On Windows, if the installer asks you to remove the previous version, uninstall the old application first and then run the 1.0.3 installer. Extract ZIP packages into a new folder.
-
-We apologize for the inconvenience of this manual update. Starting with version 1.0.3, Check for Updates helps you check for and download subsequent releases; installation remains manual.
+GitHub builds provide **Settings & Options > General > Automatic Updates**, with background checks every 1, 3, 6, 12 or 24 hours (default: 6). Notifications open the update dialog; installation remains manual.
 
 ## Highlights
 
@@ -94,6 +87,7 @@ DbWox uses JDBC-based connectivity and supports database engines available throu
 - Microsoft SQL Server
 - MySQL-compatible databases
 - DuckDB
+- SQLite (1.0.5)
 - Other JDBC-compatible database systems
 
 ## API Code Generator
@@ -118,7 +112,7 @@ The AI Assistant is designed as a database companion for the active Query Editor
 
 ### Windows
 
-1. Open the [official release](https://github.com/takatws/dbwox/releases/tag/v1.0.3) and download `DBWox-1.0.3.exe`.
+1. Open the [official release](https://github.com/takatws/dbwox/releases/tag/v1.0.5) and download `DBWox-1.0.5.exe`.
 2. If Edge displays the warning below, follow the steps to keep the file and verify its checksum before opening it.
 3. Run the installer and follow the setup wizard. The installer uses a self-signed certificate, so Windows may also display a publisher warning.
 
@@ -129,13 +123,13 @@ This SmartScreen message means the file has not established sufficient download 
 For a file downloaded from the official release above:
 
 1. In Edge **Downloads**, open the file's **⋯** menu → **Keep** → **Show more** (if shown) → **Keep anyway**. Labels may vary by Edge version/language; these options may be unavailable on managed devices. Leave SmartScreen enabled.
-2. Download [SHA256SUMS.txt](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt) from the same release and run this in PowerShell:
+2. Download [SHA256SUMS.txt](https://github.com/takatws/dbwox/releases/download/v1.0.5/SHA256SUMS.txt) from the same release and run this in PowerShell:
 
    ```powershell
-   Get-FileHash -LiteralPath "$env:USERPROFILE\Downloads\DBWox-1.0.3.exe" -Algorithm SHA256
+   Get-FileHash -LiteralPath "$env:USERPROFILE\Downloads\DBWox-1.0.5.exe" -Algorithm SHA256
    ```
 
-3. Compare the entire `Hash` value with the entry for `DBWox-1.0.3.exe` in `SHA256SUMS.txt` (letter case does not matter). Adjust the path if you saved elsewhere or Edge added `(1)` to the filename. If the values differ, do not run the file; download it again from the official release. A matching checksum confirms file integrity, not a guarantee that software is harmless.
+3. Compare the entire `Hash` value with the entry for `DBWox-1.0.5.exe` in `SHA256SUMS.txt` (letter case does not matter). Adjust the path if you saved elsewhere or Edge added `(1)` to the filename. If the values differ, do not run the file; download it again from the official release. A matching checksum confirms file integrity, not a guarantee that software is harmless.
 
 ### macOS
 
@@ -180,7 +174,7 @@ This is a portable ZIP, **not a DEB/RPM installer**. Packaging and launcher synt
 - Windows 10 or Windows 11, 64-bit, for the official Windows installer.
 - Linux distribution with a supported Java 26+ runtime.
 - macOS with a supported Java 26+ runtime.
-- Java 26 or newer for the 1.0.3 JAR; the Windows installer bundles its runtime.
+- Java 26 or newer for the 1.0.3/1.0.5 JAR; the Windows installer bundles its runtime.
 - A JDBC driver for each database engine you want to connect to.
 - Network access to remote databases and SSH servers when applicable.
 
@@ -193,7 +187,7 @@ This is a portable ZIP, **not a DEB/RPM installer**. Packaging and launcher synt
 
 ## Release Notes
 
-See [RELEASE-NOTES-1.0.3.md](RELEASE-NOTES-1.0.3.md) for the bilingual 1.0.3 release notes. For the previous release, see [readme-1.0.1.md](readme-1.0.1.md).
+See [RELEASE-NOTES-1.0.5.md](RELEASE-NOTES-1.0.5.md) for bilingual release notes. Previous release: [1.0.3](RELEASE-NOTES-1.0.3.md).
 
 ## Contributing
 
