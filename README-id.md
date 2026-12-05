@@ -5,7 +5,7 @@
 
 **Aplikasi desktop database modern, SQL workspace, AI Assistant, GIS Viewer, dan platform pembuat kode API.**
 
-[![Rilis](https://img.shields.io/badge/rilis-v1.0.5-2ea44f?style=flat-square)](https://github.com/takatws/dbwox/releases/tag/v1.0.5)
+[![Rilis](https://img.shields.io/badge/rilis-v1.0.8-2ea44f?style=flat-square)](https://github.com/takatws/dbwox/releases/tag/v1.0.8)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D4?style=flat-square)](#persyaratan-sistem)
 [![Java](https://img.shields.io/badge/runtime-Java%2026%2B-E76F00?style=flat-square&logo=openjdk)](https://adoptium.net/)
 [![Database](https://img.shields.io/badge/database-JDBC%20%2B%20DuckDB-336791?style=flat-square)](#dukungan-database)
@@ -31,28 +31,27 @@ DbWox menyediakan antarmuka desktop yang nyaman digunakan dalam mode gelap maupu
   </tr>
 </table>
 
-## DBWox 1.0.5
+## DBWox 1.0.8
 
 **Yang baru**
 
-- **SQLite:** koneksi file, explorer tabel/view dan fungsi, Describe Table/View, serta perubahan tabel melalui rekonstruksi transaksional dan rollback. Database ATTACH tersedia dalam sesi koneksi yang sama; refresh explorer setelah ATTACH/DETACH.
-- **Desain tabel:** tipe, precision/scale, dan identity mengikuti engine; aksi Add dengan validasi, Save Draft, dan Cancel.
-- **ER Diagram:** kartu dapat digeser/diresize, zoom dan scrolling, konektor ke baris kolom terkait, highlight dan tooltip relasi, serta warna mengikuti tema.
-- **Panel AI:** bubble terang/gelap lebih terbaca, syntax highlighting, Copy seluruh respons, Insert SQL tanpa menimpa query, retry Gemini 503, dan indikator progres.
-- **Antarmuka:** brand splash di kiri bawah dan dialog Exit ringkas dengan ShimmerProgressBar, Retry, serta Exit without stopping.
-- **Paket:** 97 library inti disertakan; driver JDBC dan library opsional tetap on-demand.
+- **Open Record:** tambah, edit, dan hapus record; lookup foreign key dengan F4, pencarian, paging, dan kunci gabungan; validasi referensi sebelum Save; combobox untuk enum, angka rata kanan, dan penanda kolom wajib.
+- **API Diagram:** diagram konfigurasi tersimpan dengan Zoom, Fit to View, warna mengikuti tema, dan Save as Image.
+- **Appearance:** tambahan tema dan preview, perbaikan kontras toggle serta ikon pada mode terang/gelap, dan splash screen baru.
+- **Updater GitHub:** perbaikan deteksi proses launcher, backup dan rollback. Lihat instruksi pembaruan penting di bawah.
+- Dukungan SQLite/ATTACH, editor struktur tabel, ER Diagram interaktif, dan panel AI tetap tersedia. Sebanyak 97 library inti disertakan; dependencies opsional tetap on-demand.
 
-**Unduhan — 3 Desember 2026**
+**Unduhan — 5 Desember 2026**
 
 | Platform | Versi | Paket | Ukuran unduhan |
 |---|---|---|---|
-| Windows x64 | **1.0.5** | [Installer](https://github.com/takatws/dbwox/releases/download/v1.0.5/DBWox-1.0.5.exe) | 126,5 MB (126.529.696 byte) |
-| macOS Intel / Apple Silicon | 1.0.3 | [ZIP portabel](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip) | 72,2 MB (72.204.112 byte) |
-| Linux x64 / ARM64 | 1.0.3 | [ZIP portabel](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip) | 72,2 MB (72.213.508 byte) |
+| Windows x64 | **1.0.8** | [Installer](https://github.com/takatws/dbwox/releases/download/v1.0.8/DBWox-1.0.8.exe) | 126,8 MB (126.792.352 byte) |
+| macOS Intel / Apple Silicon | **1.0.8** | [ZIP portabel](https://github.com/takatws/dbwox/releases/download/v1.0.8/DBWox-1.0.8-macos-distribution.zip) | 76,1 MB (76.059.831 byte) |
+| Linux x64 / ARM64 | **1.0.8** | [ZIP portabel](https://github.com/takatws/dbwox/releases/download/v1.0.8/DBWox-1.0.8-linux-distribution.zip) | 76,1 MB (76.069.236 byte) |
 
-Versi 1.0.5 saat ini tersedia untuk Windows. Paket macOS/Linux masih 1.0.3 dan belum mencakup perubahan 1.0.5. Ukuran memakai MB desimal, belum termasuk unduhan dependencies berikutnya.
+Ukuran memakai MB desimal dan belum termasuk unduhan dependencies berikutnya.
 
-[Rilis Windows 1.0.5](https://github.com/takatws/dbwox/releases/tag/v1.0.5) · [SHA-256 Windows](https://github.com/takatws/dbwox/releases/download/v1.0.5/SHA256SUMS.txt) · [Manifest Windows](https://github.com/takatws/dbwox/releases/download/v1.0.5/update-manifest.json) · [Checksum macOS/Linux 1.0.3](https://github.com/takatws/dbwox/releases/download/v1.0.3/SHA256SUMS.txt)
+[Rilis 1.0.8](https://github.com/takatws/dbwox/releases/tag/v1.0.8) · [SHA-256 semua platform](https://github.com/takatws/dbwox/releases/download/v1.0.8/SHA256SUMS.txt) · [Update manifest](https://github.com/takatws/dbwox/releases/download/v1.0.8/update-manifest.json)
 
 ### Dependencies sesuai kebutuhan (on-demand)
 
@@ -60,14 +59,13 @@ Driver JDBC diunduh saat diperlukan untuk engine yang dipilih. Library Docker, M
 
 ### Pembaruan
 
-- **Installer Windows GitHub 1.0.3:** gunakan **Help > Check for Updates** untuk mendeteksi dan mengunduh 1.0.5. Tidak perlu memasang 1.0.4; nomor tersebut telah digunakan untuk paket Microsoft Store.
-- **Microsoft Store:** **Help > Updates in Microsoft Store** membuka Store. Pembaruan mengikuti rilis Store; EXE GitHub tidak memperbarui instalasi MSIX Store.
-- **Versi 1.0.2 dan sebelumnya:** perbarui manual memakai paket sesuai platform di atas. Check for Updates baru tersedia mulai 1.0.3. Mohon maaf atas ketidaknyamanannya. Jika installer Windows meminta penghapusan versi lama, uninstall terlebih dahulu lalu pasang 1.0.5.
-- **macOS/Linux 1.0.3:** paket 1.0.5 belum tersedia. Jika mengganti build 1.0.3 lama, unduh ZIP 1.0.3 secara manual karena nomor versinya tetap sama.
+- **Penting untuk Windows GitHub 1.0.6 / 1.0.7:** bug updater lama dapat menyebabkan Restart to Update gagal. **Backup workspace terlebih dahulu ke luar folder instalasi, tutup DBWox, uninstall versi lama, lalu install 1.0.8.** Periksa workspace/pengaturan dan gunakan Restore Workspace jika diperlukan. Cadangkan database secara terpisah; backup workspace bukan backup isi database.
+- **Check for Updates:** rilis 1.0.8 sengaja menawarkan installer penuh kepada versi lama, dengan pemberitahuan bahasa Inggris. Paket restart tersedia sebagai aset rilis tetapi tidak ditawarkan kepada helper lama. Updater yang diperbaiki dalam 1.0.8 disiapkan untuk rilis berikutnya yang menyediakan paket kompatibel.
+- **Microsoft Store:** gunakan **Help > Updates in Microsoft Store**. Rilis Store terpisah; EXE GitHub tidak memperbarui instalasi MSIX Store.
+- **macOS/Linux:** unduh ZIP 1.0.8 dan ekstrak ke folder baru. Java desktop 26+ diperlukan. Jangan menimpa direktori aplikasi yang sedang berjalan.
+- **Versi lama lainnya:** gunakan installer/paket 1.0.8 di atas; simpan pekerjaan dan backup workspace sebelum mengganti aplikasi.
 
-Simpan pekerjaan, cadangkan konfigurasi/workspace, dan tutup DBWox sebelum memasang. Ekstrak ZIP ke folder baru. Gunakan checksum dari rilis yang sama. Installer Windows menggunakan sertifikat development self-signed.
-
-Build GitHub menyediakan **Settings & Options > General > Automatic Updates** dengan interval 1, 3, 6, 12, atau 24 jam (default 6 jam). Notifikasi membuka dialog update; pemasangan tetap manual.
+Verifikasi checksum dari rilis yang sama. Installer Windows memakai sertifikat development self-signed. Pemeriksaan otomatis tersedia melalui **Settings & Options > General > Automatic Updates**; notifikasi membuka dialog update.
 
 ## Fitur Utama
 
@@ -112,7 +110,7 @@ AI Assistant dirancang sebagai teman database untuk sesi Query Editor aktif. AI 
 
 ### Windows
 
-1. Buka [rilis resmi](https://github.com/takatws/dbwox/releases/tag/v1.0.5) dan unduh `DBWox-1.0.5.exe`.
+1. Buka [rilis resmi](https://github.com/takatws/dbwox/releases/tag/v1.0.8) dan unduh `DBWox-1.0.8.exe`.
 2. Jika Edge menampilkan peringatan berikut, ikuti langkah menyimpan file dan memverifikasi checksum sebelum membukanya.
 3. Jalankan installer dan ikuti wizard instalasi. Installer memakai sertifikat self-signed sehingga Windows juga dapat menampilkan peringatan penerbit.
 
@@ -123,17 +121,17 @@ Pesan SmartScreen ini berarti file belum memiliki reputasi unduhan yang cukup; p
 Untuk file yang diunduh dari rilis resmi di atas:
 
 1. Di **Downloads / Unduhan** Edge, buka menu **⋯** pada file → **Keep / Simpan** → **Show more / Tampilkan lebih banyak** (jika muncul) → **Keep anyway / Tetap simpan**. Nama opsi dapat berbeda menurut versi/bahasa Edge dan mungkin tidak tersedia pada perangkat yang dikelola organisasi. Biarkan SmartScreen tetap aktif.
-2. Unduh [SHA256SUMS.txt](https://github.com/takatws/dbwox/releases/download/v1.0.5/SHA256SUMS.txt) dari rilis yang sama, lalu jalankan di PowerShell:
+2. Unduh [SHA256SUMS.txt](https://github.com/takatws/dbwox/releases/download/v1.0.8/SHA256SUMS.txt) dari rilis yang sama, lalu jalankan di PowerShell:
 
    ```powershell
-   Get-FileHash -LiteralPath "$env:USERPROFILE\Downloads\DBWox-1.0.5.exe" -Algorithm SHA256
+   Get-FileHash -LiteralPath "$env:USERPROFILE\Downloads\DBWox-1.0.8.exe" -Algorithm SHA256
    ```
 
-3. Cocokkan seluruh nilai `Hash` dengan baris `DBWox-1.0.5.exe` dalam `SHA256SUMS.txt` (huruf besar/kecil tidak berpengaruh). Sesuaikan path jika lokasi unduhan berbeda atau Edge menambahkan `(1)` pada nama file. Jika nilainya berbeda, jangan jalankan file; unduh ulang dari rilis resmi. Checksum yang cocok memastikan integritas file, bukan jaminan bahwa perangkat lunak bebas bahaya.
+3. Cocokkan seluruh nilai `Hash` dengan baris `DBWox-1.0.8.exe` dalam `SHA256SUMS.txt` (huruf besar/kecil tidak berpengaruh). Sesuaikan path jika lokasi unduhan berbeda atau Edge menambahkan `(1)` pada nama file. Jika nilainya berbeda, jangan jalankan file; unduh ulang dari rilis resmi. Checksum yang cocok memastikan integritas file, bukan jaminan bahwa perangkat lunak bebas bahaya.
 
 ### macOS
 
-**[Unduh DBWox 1.0.3 untuk macOS (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-macos-distribution.zip)**
+**[Unduh DBWox 1.0.8 untuk macOS (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.8/DBWox-1.0.8-macos-distribution.zip)**
 
 1. Instal **Java JDK 26 atau lebih baru** sesuai Mac Anda: **ARM64/aarch64** untuk Apple Silicon, atau **x64/x86_64** untuk Intel. Java belum disertakan dalam ZIP ini.
 2. Ekstrak seluruh ZIP dan simpan JAR, folder `lib`, serta skrip dalam satu folder.
@@ -152,7 +150,7 @@ Opsional: jalankan `bash build-macos.sh` **di Mac dengan JDK lengkap** untuk mem
 
 ### Linux
 
-**[Unduh DBWox 1.0.3 untuk Linux (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.3/DBWox-1.0.3-linux-distribution.zip)**
+**[Unduh DBWox 1.0.8 untuk Linux (ZIP)](https://github.com/takatws/dbwox/releases/download/v1.0.8/DBWox-1.0.8-linux-distribution.zip)**
 
 1. Instal **Java 26 atau lebih baru (JDK desktop, bukan headless-only)** sesuai prosesor: **x86_64** atau **ARM64/aarch64**. Java belum disertakan dalam ZIP ini.
 2. Ekstrak seluruh ZIP dan simpan JAR, folder `lib`, serta launcher dalam satu folder.
@@ -174,7 +172,7 @@ Paket ini berupa ZIP portable, **bukan installer DEB/RPM**. Packaging dan sintak
 - Windows 10 atau Windows 11 64-bit untuk installer resmi Windows.
 - Distribusi Linux dengan Java 26+.
 - macOS dengan Java 26+.
-- Java 26 atau versi lebih baru untuk JAR 1.0.3/1.0.5; installer Windows menyertakan runtime.
+- Java 26 atau versi lebih baru untuk JAR 1.0.8; installer Windows menyertakan runtime.
 - JDBC driver untuk setiap database yang ingin digunakan.
 - Akses jaringan ke database dan server SSH jika diperlukan.
 
@@ -187,7 +185,7 @@ Paket ini berupa ZIP portable, **bukan installer DEB/RPM**. Packaging dan sintak
 
 ## Catatan Rilis
 
-Lihat [RELEASE-NOTES-1.0.5.md](RELEASE-NOTES-1.0.5.md) untuk catatan rilis dua bahasa. Rilis sebelumnya: [1.0.3](RELEASE-NOTES-1.0.3.md).
+Lihat [catatan rilis 1.0.8](https://github.com/takatws/dbwox/releases/tag/v1.0.8), termasuk petunjuk migrasi dan hasil verifikasi.
 
 ## Kontribusi
 
